@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "home-calculators-zig — Pure-Math Residential Sizing Calculators & OHQS v1.11.1 Validators for Zig"
+message: "If you use this zero-dependency Zig residential sizing and OHQS validation library, please cite it using the metadata below."
+type: software
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+repository-code: "https://github.com/instabids/home-calculators-zig"
+url: "https://github.com/instabids/home-calculators-zig"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-28"
+keywords:
+  - zig
+  - home-improvement
+  - construction-calculator
+  - open-home-quote-standard
+  - residential-sizing
+  - civic-tech

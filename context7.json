@@ -1,0 +1,10 @@
+{
+  "projectTitle": "home-calculators-zig (instabids/home-calculators-zig)",
+  "description": "Zero-dependency pure-Zig (0.13+) library implementing 36 residential trade geometry, sizing, and material-quantity calculators plus Open Home Quote Standard (OHQS v1.11.1) offline validators.",
+  "folders": ["src"],
+  "rules": [
+    "All 36 calculators compute physical dimensions, engineering sizing, and material quantities only — never invented dollar prices or cost estimates.",
+    "Zero third-party dependencies; uses Zig standard library only.",
+    "OHQS validators enforce CC-BY-4.0 license, RFC 0001 forward-only branching, official .gov municipal URLs, verbatim non-legal-advice disclaimers, and §3.5 physical safety checks."
+  ]
+}
